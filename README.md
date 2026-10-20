@@ -1,4 +1,4 @@
-# Ultra-Low-Power IoT Sensor Node
+# Design and Implementation of an Ultra-Low-Power FSM-Based IoT Sensor Node Controller Using Unified Power Management
 
 An ultra-low-power IoT ASIC sensor node implementing power gating, adaptive voltage scaling, and FSM-based sleep/wake control for energy efficiency. The design was validated using a UPF-driven synthesis flow in Cadence Virtuoso and Genus.
 
